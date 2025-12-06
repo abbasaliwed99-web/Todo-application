@@ -1,0 +1,198 @@
+/* RESET + BASE */
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: #eef2f7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* PAGE WRAPPER */
+.page {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 40px 0;
+}
+
+/* CARD / MAIN BOX */
+.card {
+  width: 600px;
+  max-width: 880px;
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 16px;
+  box-shadow: 0px 10px 30px rgba(0,0,0,0.08);
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* HEADING */
+.title {
+  font-size: 30px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 25px;
+  color: #1f2937;
+}
+
+/* INPUT ROW */
+.input-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input-row input {
+  flex: 1;
+  padding: 12px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+.input-row input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25);
+}
+
+/* ADD BUTTON */
+.btn-add {
+  background: #2563eb;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: 0.25s ease;
+}
+
+.btn-add:hover {
+  background: #1e40af;
+  transform: translateY(-2px);
+}
+
+/* TODO LIST */
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* TODO ITEM */
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  padding: 14px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  transition: 0.2s ease;
+}
+
+.todo-item:hover {
+  background: #f3f4f6;
+  transform: scale(1.01);
+}
+
+/* TODO TEXT */
+.todo-text {
+  flex: 1;
+  font-size: 17px;
+  cursor: pointer;
+  padding-right: 10px;
+}
+
+.todo-text.completed {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+/* EDIT INPUT */
+.edit-input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+/* ACTION BUTTONS */
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* BIG BLUE EDIT BUTTON */
+.btn-edit {
+  background: #3b82f6;
+  padding: 10px 14px;
+  border-radius: 10px;
+  color: white;
+  font-size: 18px;
+  transition: 0.2s ease;
+}
+
+.btn-edit:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+/* BIG RED DELETE BUTTON */
+.btn-delete {
+  background: #ef4444;
+  padding: 10px 14px;
+  border-radius: 10px;
+  color: white;
+  font-size: 18px;
+  transition: 0.2s ease;
+}
+
+.btn-delete:hover {
+  background: #b91c1c;
+  transform: translateY(-2px);
+}
+
+/* GREEN SAVE BUTTON */
+.btn-save {
+  background: #16a34a;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-size: 15px;
+  color: white;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.btn-save:hover {
+  background: #15803d;
+  transform: translateY(-2px);
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+  .card {
+    margin: 0 16px;
+    padding: 20px;
+  }
+
+  .btn-edit,
+  .btn-delete {
+    padding: 8px 10px;
+  }
+}
